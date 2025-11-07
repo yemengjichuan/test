@@ -1,0 +1,109 @@
+/* 全体の余白・フォント */
+body {
+    font-family: sans-serif;
+    padding: 10px;
+    background-color: #fdfdfd;
+    color: #333;
+}
+
+/* 見出し */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* 入力フォーム */
+label {
+    font-weight: bold;
+}
+input[type="text"] {
+    width: 70%;
+    padding: 8px;
+    margin-right: 5px;
+    font-size: 16px;
+}
+button {
+    padding: 8px 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* 結果コンテナ */
+#result > div {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 20px;
+    background-color: #fff;
+}
+
+/* セット名・開始位置 */
+#result strong {
+    display: block;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+/* 次のカード表示 */
+.next-card-container {
+    overflow-x: auto;
+    white-space: nowrap;
+    margin: 5px 0 10px 0;
+}
+
+.next-card-container img {
+    height: 200px;
+    margin-right: 5px;
+    border-radius: 5px;
+}
+
+/* LRカード横スクロール */
+.lr-card-container {
+    display: flex;
+    overflow-x: auto;
+    gap: 5px;
+    padding: 5px 0;
+}
+
+.lr-card-container img {
+    height: 100px;
+    border-radius: 5px;
+}
+
+/* スラッシュカードの数字表示 */
+.card-label {
+    text-align: center;
+    font-size: 12px;
+    margin-top: 2px;
+    color: #555;
+}
+
+/* 距離表示 */
+#result p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* 入力欄とボタンを縦並びにしてボタンを横長に */
+#inputNumbers {
+    width: 100%;
+    padding: 8px;
+    font-size: 16px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+#searchBtn {
+    width: 100%;
+    padding: 12px 0;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+#searchBtn:hover {
+    background-color: #45a049;
+}
